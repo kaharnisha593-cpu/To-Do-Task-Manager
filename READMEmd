@@ -1,0 +1,81 @@
+# 📝 To-Do Task Manager
+
+A simple, user-friendly and interactive To-Do Task Manager that helps users organize their daily activities, manage tasks and improve productivity.
+
+## 🚀 Features
+
+- Add new tasks
+- View all tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed
+- User-friendly interface
+- Responsive design
+- MongoDB database integration
+
+## 💻 Technologies Used
+
+**Frontend:**
+- HTML5
+- CSS3
+- JavaScript
+
+**Backend:**
+- Node.js
+- Express.js
+- MongoDB
+
+## 📂 Project Structure
+
+```text
+todo-task-manager/
+│
+├── frontend/
+├── backend/
+├── package.json
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/kaharnisha593-cpu/To-Do-Task-Manager.git
+```
+
+2. Open the project folder:
+
+```bash
+cd todo-task-manager
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Configure your MongoDB connection.
+
+5. Start the backend server:
+
+```bash
+npm start
+```
+
+6. Open the frontend in your browser.
+
+## 🎯 Project Objective
+
+The main objective of this project is to develop a task management application that allows users to organize their daily work efficiently and track their task completion.
+
+## 👩‍💻 Author
+
+**Nisha**
+
+GitHub: https://github.com/kaharnisha593-cpu
+
+---
+
+⭐ If you like this project, don't forget to star the repository!

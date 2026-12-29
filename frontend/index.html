@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="main-header">
+            <div>
+                <h1>My Task Manager</h1>
+                <p>Organize your day, achieve your goals.</p>
+            </div>
+            <button id="addTaskBtn" class="primary-btn">+ Add New Task</button>
+        </header>
+
+        <!-- Dashboard Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>All Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Tasks</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="stat-card overdue-card">
+                <h3>Overdue Tasks</h3>
+                <p id="overdueTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Upcoming Tasks</h3>
+                <p id="upcomingTasks">0</p>
+            </div>
+
+        </section>
+
+        <!-- Progress Section -->
+        <section class="dashboard-panel">
+            <div class="section-heading">
+                <h2>Task Progress</h2>
+                <strong id="progressPercentage">0%</strong>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <p id="progressText">You have not completed any tasks yet.</p>
+        </section>
+
+        <!-- Upcoming Tasks -->
+        <section class="dashboard-panel">
+            <h2>Upcoming Tasks</h2>
+            <div id="upcomingList">
+                <p class="empty-message">No upcoming tasks.</p>
+            </div>
+        </section>
+
+        <!-- Add / Edit Task Form -->
+        <section id="taskFormSection" class="task-form hidden">
+
+            <h2 id="formTitle">Add New Task</h2>
+
+            <form id="taskForm">
+
+                <input type="hidden" id="taskId">
+
+                <label for="title">Task Title</label>
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Enter task title"
+                    maxlength="100"
+                    required
+                >
+
+                <label for="description">Description</label>
+                <textarea
+                    id="description"
+                    placeholder="Enter task description"
+                    rows="4"
+                ></textarea>
+
+                <label for="priority">Priority</label>
+                <select id="priority">
+                    <option value="Low">Low</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <label for="category">Category</label>
+                <select id="category">
+                    <option value="Personal">Personal</option>
+                    <option value="Work">Work</option>
+                    <option value="Study">Study</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Health">Health</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="dueDate">Due Date</label>
+                <input type="date" id="dueDate">
+
+                <div class="form-buttons">
+                    <button type="submit" id="saveBtn" class="primary-btn">
+                        Save Task
+                    </button>
+
+                    <button type="button" id="cancelBtn" class="secondary-btn">
+                        Cancel
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- My Tasks -->
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+
+            <!-- Search and Filters -->
+            <div class="filters">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search tasks..."
+                >
+
+                <select id="priorityFilter">
+                    <option value="All">All Priorities</option>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <select id="statusFilter">
+                    <option value="All">All Status</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <select id="categoryFilter">
+                    <option value="All">All Categories</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Work">Work</option>
+                    <option value="Study">Study</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Health">Health</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="dueSoon">Due Date: Soonest</option>
+                    <option value="dueLate">Due Date: Latest</option>
+                    <option value="priorityHigh">Priority: High to Low</option>
+                    <option value="priorityLow">Priority: Low to High</option>
+                </select>
+
+            </div>
+
+            <!-- Task List -->
+            <div id="taskList">
+                <p class="empty-message">Loading tasks...</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>My Task Manager | Stay Organized, Stay Productive.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
